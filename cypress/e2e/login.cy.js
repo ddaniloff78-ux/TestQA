@@ -11,7 +11,21 @@ describe ('Вход в систему', () => {
         cy.get('input[name="username"]').should('be.visible');
     });
 
+        // Тест успешного входа
+/*        it('Успешная авторизация', () => {
+            cy.get('input[name="username"]')
+                .type(testdata.validUser.login);
 
+            cy.get('input[name="password"]')
+                .type(testdata.validUser.password);
+
+            cy.get('button[type="submit"]')
+                .click();
+            cy.url().should('include', '/dashboard');
+
+            cy.get('.oxd-topbar-header-breadcrumb')
+                .should('contain', 'Dashboard');
+        });*/ 
             
         // Тест на отказ
         it('Негативная авторизация', () => {
